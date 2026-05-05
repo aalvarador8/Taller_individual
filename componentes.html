@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styleguide | Componentes</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="variables.css">
+
+
+
+</head>
+<body>
+
+    <header class="sg-header container">
+        <h1>Sistema de Diseño UI</h1>
+        <p>Catálogo de componentes base para el proyecto NexaBuild.</p>
+    </header>
+
+    <main class="container">
+        
+    
+        <section class="sg-section">
+            <h2 class="sg-section-title">1. Paleta de Colores</h2>
+            <div class="sg-color-grid">
+                <div class="sg-color-box" style="background-color: var(--color-primary); color: white;">Primary</div>
+                <div class="sg-color-box" style="background-color: var(--color-primary-hover); color: white;">Primary Hover</div>
+                <div class="sg-color-box" style="background-color: var(--color-surface);">Surface (Blanco)</div>
+                <div class="sg-color-box" style="background-color: var(--color-bg);">Background</div>
+                <div class="sg-color-box" style="background-color: var(--color-text-main); color: white;">Text Main</div>
+                <div class="sg-color-box" style="background-color: var(--color-text-muted); color: white;">Text Muted</div>
+                <div class="sg-color-box" style="background-color: var(--color-border);">Border</div>
+                <div class="sg-color-box" style="background-color: var(--color-error); color: white;">Error</div>
+                <div class="sg-color-box" style="background-color: var(--color-success); color: white;">Success</div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: TIPOGRAFÍA -->
+        <section class="sg-section">
+            <h2 class="sg-section-title">2. Tipografía</h2>
+            <div style="display: flex; flex-direction: column; gap: 1rem;">
+                <div>
+                    <span style="color: var(--color-text-muted); font-size: 0.875rem;">Título Hero (2.25rem / 3.5rem)</span>
+                    <h1 style="font-size: 2.25rem; line-height: 1.2;">Construye el futuro hoy</h1>
+                </div>
+                <div>
+                    <span style="color: var(--color-text-muted); font-size: 0.875rem;">Subtítulos (1.5rem)</span>
+                    <h2 style="font-size: 1.5rem;">Crea tu cuenta</h2>
+                </div>
+                <div>
+                    <span style="color: var(--color-text-muted); font-size: 0.875rem;">Párrafo Base (1rem)</span>
+                    <p>El zorro marrón rápido salta sobre el perro perezoso. Esta es una muestra de texto estándar para comprobar el espaciado, el peso y la legibilidad general de la fuente Inter.</p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="sg-section">
+            <h2 class="sg-section-title">3. Botones</h2>
+            <div class="flex-gap">
+                <button class="btn btn--primary">Botón Primario</button>
+                <button class="btn btn--outline">Botón Secundario (Outline)</button>
+                <button class="btn btn--primary" disabled style="opacity: 0.5; cursor: not-allowed;">Botón Deshabilitado</button>
+            </div>
+        </section>
+
+       
+        <section class="sg-section">
+            <h2 class="sg-section-title">4. Elementos de Formulario (Estados)</h2>
+            <div class="max-w-md">
+                
+              
+                <div class="form-group">
+                    <label class="form-label">Input Estado Normal</label>
+                    <input type="text" class="form-control" placeholder="Escribe aquí...">
+                </div>
+
+                
+                <div class="form-group">
+                    <label class="form-label">Select (Opciones)</label>
+                    <select class="form-control">
+                        <option>Opción 1</option>
+                        <option>Opción 2</option>
+                    </select>
+                </div>
+
+              
+                <div class="form-group is-invalid">
+                    <label class="form-label">Estado de Error Activo</label>
+                    <input type="email" class="form-control" value="correo_invalido">
+                    <span class="form-error-msg">Este es un mensaje de error de validación.</span>
+                </div>
+
+                
+                <div class="form-group">
+                    <div class="form-check">
+                        <input type="checkbox" id="check-demo" class="form-check-input" checked>
+                        <label for="check-demo" class="form-check-label">
+                            Un checkbox estándar con su etiqueta.
+                        </label>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        
+        <section class="sg-section">
+            <h2 class="sg-section-title">5. Tarjetas (Cards) y Alertas</h2>
+            
+            <div class="alert-success max-w-md">
+                ¡Operación realizada con éxito!
+            </div>
+
+            <div class="card max-w-md" style="margin-top: 1rem;">
+                <h3 style="margin-bottom: 1rem;">Tarjeta Base (.card)</h3>
+                <p style="color: var(--color-text-muted);">
+                    Se utiliza para agrupar contenido relacionado, como el formulario de registro. Contiene sombras sutiles y bordes redondeados controlados por variables.
+                </p>
+                <button class="btn btn--primary" style="margin-top: 1.5rem; width: 100%;">Acción en tarjeta</button>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

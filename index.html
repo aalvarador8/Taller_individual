@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Despega tu Proyecto | Registro</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="variables.css">
+
+</head>
+<body>
+
+    
+    <header class="header">
+        <div class="container">
+            <a href="#" class="header__logo">NexaBuild.</a>
+        </div>
+    </header>
+
+    
+    <main class="container hero">
+        <div class="hero__content">
+            <h1 class="hero__title">Construye el futuro de tu negocio hoy</h1>
+            <p class="hero__description">
+                Únete a nuestra plataforma exclusiva. Regístrate ahora para obtener acceso anticipado a herramientas de gestión que potenciarán la productividad de tu equipo al máximo.
+            </p>
+        </div>
+
+        <div class="hero__form-wrapper">
+          
+            <form id="registroForm" class="card" novalidate>
+                <div id="mensajeExito" class="alert-success">
+                    ¡Gracias por registrarte! Nos pondremos en contacto pronto.
+                </div>
+
+                
+                <div class="form-group" id="grupo-nombre">
+                    <label for="nombre" class="form-label">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" class="form-control" placeholder="Ej. Ana García">
+                    <span class="form-error-msg">Por favor, ingresa tu nombre completo.</span>
+                </div>
+
+                
+                <div class="form-group" id="grupo-email">
+                    <label for="email" class="form-label">Correo electrónico</label>
+                    <input type="email" id="email" name="email" class="form-control" placeholder="ana@ejemplo.com">
+                    <span class="form-error-msg">Ingresa un formato de correo válido.</span>
+                </div>
+
+               
+                <div class="form-group" id="grupo-rol">
+                    <label for="rol" class="form-label">¿Cuál es tu área de trabajo?</label>
+                    <select id="rol" name="rol" class="form-control">
+                        <option value="" disabled selected>Selecciona una opción...</option>
+                        <option value="desarrollo">Desarrollo de Software</option>
+                        <option value="diseno">Diseño UI/UX</option>
+                        <option value="marketing">Marketing Digital</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                    <span class="form-error-msg">Debes seleccionar un área.</span>
+                </div>
+
+                
+                <div class="form-group" id="grupo-terminos">
+                    <div class="form-check">
+                        <input type="checkbox" id="terminos" name="terminos" class="form-check-input">
+                        <label for="terminos" class="form-check-label">
+                            He leído y acepto los <a href="#" style="color: var(--color-primary);">términos y condiciones</a> y la política de privacidad.
+                        </label>
+                    </div>
+                    <span class="form-error-msg" style="margin-left: 1.5rem;">Debes aceptar los términos para continuar.</span>
+                </div>
+
+                <button type="submit" class="btn btn--primary">Crear cuenta gratis</button>
+            </form>
+        </div>
+    </main>
+
+    
+    <script src="app.js"></script>
+</body>
+</html>
